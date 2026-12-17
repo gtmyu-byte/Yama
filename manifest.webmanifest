@@ -1,0 +1,19 @@
+{
+ "name": "漢文用字マスター",
+ "short_name": "漢文用字",
+ "description": "共通テスト漢文の重要な用字を覚えて練習するアプリ",
+ "lang": "ja",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#17485c",
+ "theme_color": "#17485c",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
